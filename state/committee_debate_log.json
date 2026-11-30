@@ -1,35 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30T05:20:28.937314+00:00",
-    "symbol": "SUNTV",
-    "ticker": "SUNTV.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 8.11,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_PE",
-    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
-  },
-  {
-    "timestamp": "2026-11-30T05:20:59.722775+00:00",
-    "symbol": "ZEEL",
-    "ticker": "ZEEL.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "neutral",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 4.97,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 4.97/10 below execution threshold 7.0."
-  },
-  {
     "timestamp": "2026-11-30T05:21:00.898682+00:00",
     "symbol": "EXIDEIND",
     "ticker": "EXIDEIND.NS",
@@ -2998,5 +2968,35 @@
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "SCALP_PE",
     "reasoning": "Bearish Downside Consensus Approved (6.77/10)."
+  },
+  {
+    "timestamp": "2026-11-30T05:47:08.813205+00:00",
+    "symbol": "NIFTY",
+    "ticker": "^NSEI",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 6.25,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.25/10)."
+  },
+  {
+    "timestamp": "2026-11-30T05:47:09.866468+00:00",
+    "symbol": "BANKNIFTY",
+    "ticker": "^NSEBANK",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 7.71,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Consensus Approved (7.71/10): Bull Conviction 3.0 vs Bear Risk 5.8."
   }
 ]
