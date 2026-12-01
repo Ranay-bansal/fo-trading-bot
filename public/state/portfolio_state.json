@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-01T05:53:16.177700Z",
-  "pool_total": 537284.1799999997,
-  "pool_available": 4314.7399999997415,
-  "pool_deployed": 532774.35,
-  "daily_pnl_inr": 47127.08,
-  "daily_pnl_pct": 9.43,
-  "total_brokerage_paid_inr": 82389.02,
+  "last_updated": "2026-12-01T06:01:35.443103Z",
+  "pool_total": 537020.3399999997,
+  "pool_available": 14789.989999999741,
+  "pool_deployed": 522230.35,
+  "daily_pnl_inr": 47058.33,
+  "daily_pnl_pct": 9.41,
+  "total_brokerage_paid_inr": 82425.77,
   "trades_today": 49,
   "open_positions": [
     {
@@ -92,28 +92,6 @@
       "brokerage_paid_inr": 20.0,
       "side": "BUY",
       "waterfall_score": 8.5
-    },
-    {
-      "ticker": "ITC.NS",
-      "contract_type": "SCALP_PE",
-      "symbol": "ITC",
-      "strike_price": 315.0,
-      "lots": 1,
-      "total_shares": 1600,
-      "entry_premium": 6.59,
-      "target_premium": 7.78,
-      "sl_premium": 5.8,
-      "highest_premium": 7.15,
-      "entry_spot": 308.8,
-      "sl_spot": 312.51,
-      "target_spot": 304.17,
-      "entered_at": "2026-12-01T04:17:08.571388Z",
-      "order_id": "ITC_SCALP_PE_20261201_041708",
-      "brokerage_paid_inr": 20.0,
-      "delta": -0.7956,
-      "expiry_dte": 7,
-      "verdict": "SCALP_PE",
-      "waterfall_score": 7.58
     },
     {
       "ticker": "TCS.NS",
