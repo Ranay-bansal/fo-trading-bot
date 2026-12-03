@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "last_updated": "2026-12-03T05:01:28.183486Z",
   "pool_total": 538497.5999999999,
   "pool_available": 406.69999999983975,
@@ -7,6 +8,16 @@
   "daily_pnl_pct": 3.81,
   "total_brokerage_paid_inr": 92497.09000000005,
   "trades_today": 34,
+=======
+  "last_updated": "2026-12-03T05:32:27.289592Z",
+  "pool_total": 540536.4399999998,
+  "pool_available": 953.7299999998413,
+  "pool_deployed": 539479.5,
+  "daily_pnl_inr": 21282.220000000016,
+  "daily_pnl_pct": 4.26,
+  "total_brokerage_paid_inr": 92675.40000000007,
+  "trades_today": 38,
+>>>>>>> 039f0af (state: f&o scan updates (2026-12-03 05:32:27 UTC))
   "open_positions": [
     {
       "ticker": "RELIANCE.NS",
@@ -24,23 +35,6 @@
       "brokerage_paid_inr": 20.0,
       "side": "SELL",
       "waterfall_score": 2.9
-    },
-    {
-      "ticker": "HDFCBANK.NS",
-      "contract_type": "EQUITY_CASH",
-      "symbol": "HDFCBANK",
-      "strike_price": 0.0,
-      "lots": 1,
-      "total_shares": 89,
-      "entry_premium": 868.95,
-      "entry_spot": 868.95,
-      "sl_spot": 860.26,
-      "target_spot": 881.98,
-      "entered_at": "2026-12-03T03:45:57.444284Z",
-      "order_id": "HDFCBANK_CASH_BUY_20261203_034557",
-      "brokerage_paid_inr": 20.0,
-      "side": "BUY",
-      "waterfall_score": 7.5
     },
     {
       "ticker": "BHARTIARTL.NS",
@@ -77,28 +71,6 @@
       "waterfall_score": 7.5
     },
     {
-      "ticker": "^NSEBANK",
-      "contract_type": "SCALP_PE",
-      "symbol": "BANKNIFTY",
-      "strike_price": 63800.0,
-      "lots": 2,
-      "total_shares": 30,
-      "entry_premium": 570.19,
-      "target_premium": 672.82,
-      "sl_premium": 501.77,
-      "highest_premium": 664.43,
-      "entry_spot": 63664.15,
-      "sl_spot": 64428.12,
-      "target_spot": 62709.19,
-      "entered_at": "2026-12-03T04:17:11.094781Z",
-      "order_id": "BANKNIFTY_SCALP_PE_20261203_041711",
-      "brokerage_paid_inr": 20.0,
-      "delta": -0.5123,
-      "expiry_dte": 7,
-      "verdict": "SCALP_PE",
-      "waterfall_score": 8.77
-    },
-    {
       "ticker": "NIFTY_FIN_SERVICE.NS",
       "contract_type": "SCALP_PE",
       "symbol": "FINNIFTY",
@@ -130,7 +102,11 @@
       "entry_premium": 633.81,
       "target_premium": 747.9,
       "sl_premium": 557.75,
+<<<<<<< HEAD
       "highest_premium": 705.36,
+=======
+      "highest_premium": 734.72,
+>>>>>>> 039f0af (state: f&o scan updates (2026-12-03 05:32:27 UTC))
       "entry_spot": 73592.2,
       "sl_spot": 74475.31,
       "target_spot": 72488.32,
@@ -235,7 +211,7 @@
       "entry_premium": 548.03,
       "target_premium": 646.68,
       "sl_premium": 482.27,
-      "highest_premium": 552.12,
+      "highest_premium": 570.2,
       "entry_spot": 63491.55,
       "sl_spot": 64253.45,
       "target_spot": 62539.18,
@@ -301,7 +277,11 @@
       "entry_premium": 24.13,
       "target_premium": 28.47,
       "sl_premium": 21.23,
+<<<<<<< HEAD
       "highest_premium": 25.82,
+=======
+      "highest_premium": 24.49,
+>>>>>>> 039f0af (state: f&o scan updates (2026-12-03 05:32:27 UTC))
       "entry_spot": 2025.6,
       "sl_spot": 2049.91,
       "target_spot": 1995.22,
@@ -323,7 +303,11 @@
       "entry_premium": 117.71,
       "target_premium": 138.9,
       "sl_premium": 103.58,
+<<<<<<< HEAD
       "highest_premium": 118.31,
+=======
+      "highest_premium": 118.11,
+>>>>>>> 039f0af (state: f&o scan updates (2026-12-03 05:32:27 UTC))
       "entry_spot": 1080.8,
       "sl_spot": 1093.77,
       "target_spot": 1064.59,
@@ -389,7 +373,11 @@
       "entry_premium": 15.22,
       "target_premium": 17.96,
       "sl_premium": 13.39,
+<<<<<<< HEAD
       "highest_premium": 16.91,
+=======
+      "highest_premium": 17.56,
+>>>>>>> 039f0af (state: f&o scan updates (2026-12-03 05:32:27 UTC))
       "entry_spot": 917.05,
       "sl_spot": 928.05,
       "target_spot": 903.29,
@@ -402,26 +390,87 @@
       "waterfall_score": 8.11
     },
     {
-      "ticker": "DRREDDY.NS",
-      "contract_type": "SCALP_CE",
-      "symbol": "DRREDDY",
-      "strike_price": 1350.0,
+      "ticker": "HDFCBANK.NS",
+      "contract_type": "EQUITY_CASH",
+      "symbol": "HDFCBANK",
+      "strike_price": 0.0,
       "lots": 1,
-      "total_shares": 125,
-      "entry_premium": 36.62,
-      "target_premium": 43.21,
-      "sl_premium": 32.23,
-      "highest_premium": 36.62,
-      "entry_spot": 1383.2,
-      "sl_spot": 1366.6,
-      "target_spot": 1403.95,
-      "entered_at": "2026-12-03T04:47:52.030205Z",
-      "order_id": "DRREDDY_SCALP_CE_20261203_044752",
+      "total_shares": 94,
+      "entry_premium": 859.35,
+      "entry_spot": 859.35,
+      "sl_spot": 867.94,
+      "target_spot": 846.46,
+      "entered_at": "2026-12-03T05:31:30.260122Z",
+      "order_id": "HDFCBANK_CASH_SELL_20261203_053130",
       "brokerage_paid_inr": 20.0,
-      "delta": 0.8828,
+      "side": "SELL",
+      "waterfall_score": 3.0
+    },
+    {
+      "ticker": "^NSEI",
+      "contract_type": "SCALP_PE",
+      "symbol": "NIFTY",
+      "strike_price": 25650.0,
+      "lots": 1,
+      "total_shares": 25,
+      "entry_premium": 225.52,
+      "target_premium": 266.11,
+      "sl_premium": 198.46,
+      "highest_premium": 225.52,
+      "entry_spot": 25606.6,
+      "sl_spot": 25913.88,
+      "target_spot": 25222.5,
+      "entered_at": "2026-12-03T05:32:24.860939Z",
+      "order_id": "NIFTY_SCALP_PE_20261203_053224",
+      "brokerage_paid_inr": 20.0,
+      "delta": -0.504,
       "expiry_dte": 7,
-      "verdict": "SCALP_CE",
-      "waterfall_score": 10.0
+      "verdict": "SCALP_PE",
+      "waterfall_score": 7.82
+    },
+    {
+      "ticker": "^NSEBANK",
+      "contract_type": "SCALP_PE",
+      "symbol": "BANKNIFTY",
+      "strike_price": 63500.0,
+      "lots": 1,
+      "total_shares": 15,
+      "entry_premium": 540.65,
+      "target_premium": 637.97,
+      "sl_premium": 475.77,
+      "highest_premium": 540.65,
+      "entry_spot": 63427.95,
+      "sl_spot": 64189.09,
+      "target_spot": 62476.53,
+      "entered_at": "2026-12-03T05:32:26.086742Z",
+      "order_id": "BANKNIFTY_SCALP_PE_20261203_053226",
+      "brokerage_paid_inr": 20.0,
+      "delta": -0.4936,
+      "expiry_dte": 7,
+      "verdict": "SCALP_PE",
+      "waterfall_score": 7.82
+    },
+    {
+      "ticker": "NIFTY_FIN_SERVICE.NS",
+      "contract_type": "SCALP_PE",
+      "symbol": "FINNIFTY",
+      "strike_price": 28650.0,
+      "lots": 1,
+      "total_shares": 25,
+      "entry_premium": 242.52,
+      "target_premium": 286.17,
+      "sl_premium": 213.42,
+      "highest_premium": 242.52,
+      "entry_spot": 28620.35,
+      "sl_spot": 28963.79,
+      "target_spot": 28191.04,
+      "entered_at": "2026-12-03T05:32:27.266170Z",
+      "order_id": "FINNIFTY_SCALP_PE_20261203_053227",
+      "brokerage_paid_inr": 20.0,
+      "delta": -0.4918,
+      "expiry_dte": 7,
+      "verdict": "SCALP_PE",
+      "waterfall_score": 7.82
     }
   ],
   "kill_switch_active": false,
