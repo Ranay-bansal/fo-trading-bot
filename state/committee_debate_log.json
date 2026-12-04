@@ -1,20 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04T06:04:26.869272+00:00",
-    "symbol": "SJVN",
-    "ticker": "SJVN.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "neutral",
-    "news_stance": "neutral",
-    "bull_stance": "bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 5.96,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
-  },
-  {
     "timestamp": "2026-12-04T06:05:00.135083+00:00",
     "symbol": "NIFTY",
     "ticker": "^NSEI",
@@ -2998,5 +2983,20 @@
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "SCALP_CE",
     "reasoning": "Consensus Approved (7.17/10): Bull Conviction 6.7 vs Bear Risk 2.4."
+  },
+  {
+    "timestamp": "2026-12-04T06:47:03.077082+00:00",
+    "symbol": "NIFTY",
+    "ticker": "^NSEI",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 6.77,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.77/10)."
   }
 ]
