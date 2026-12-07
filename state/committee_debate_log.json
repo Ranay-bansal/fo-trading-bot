@@ -1,35 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07T05:47:11.147320+00:00",
-    "symbol": "INFY",
-    "ticker": "INFY.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
-  },
-  {
-    "timestamp": "2026-12-07T05:47:12.252294+00:00",
-    "symbol": "HDFCBANK",
-    "ticker": "HDFCBANK.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
-    "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
-  },
-  {
     "timestamp": "2026-12-07T05:47:13.457573+00:00",
     "symbol": "ICICIBANK",
     "ticker": "ICICIBANK.NS",
@@ -2998,5 +2968,35 @@
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
     "reasoning": "Consensus Approved (7.67/10): Bull Conviction 4.4 vs Bear Risk 5.1."
+  },
+  {
+    "timestamp": "2026-12-07T06:02:14.506249+00:00",
+    "symbol": "NIFTY",
+    "ticker": "^NSEI",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 7.19,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Consensus Approved (7.19/10): Bull Conviction 3.8 vs Bear Risk 5.1."
+  },
+  {
+    "timestamp": "2026-12-07T06:02:15.740481+00:00",
+    "symbol": "BANKNIFTY",
+    "ticker": "^NSEBANK",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.77,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Consensus Approved (8.77/10): Bull Conviction 1.6 vs Bear Risk 7.3."
   }
 ]
