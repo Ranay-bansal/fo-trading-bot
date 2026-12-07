@@ -1,20 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07T08:35:34.216623+00:00",
-    "symbol": "SUZLON",
-    "ticker": "SUZLON.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.21,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
-  },
-  {
     "timestamp": "2026-12-07T08:35:35.377683+00:00",
     "symbol": "CESC",
     "ticker": "CESC.NS",
@@ -2998,5 +2983,20 @@
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "SCALP_PE",
     "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
+  },
+  {
+    "timestamp": "2026-12-07T09:02:44.217530+00:00",
+    "symbol": "NIFTY",
+    "ticker": "^NSEI",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 8.24,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Consensus Approved (8.24/10): Bull Conviction 2.3 vs Bear Risk 6.6."
   }
 ]
