@@ -1,20 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08T06:05:23.590573+00:00",
-    "symbol": "INDIACEM",
-    "ticker": "INDIACEM.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 8.11,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_PE",
-    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
-  },
-  {
     "timestamp": "2026-12-08T06:05:24.790962+00:00",
     "symbol": "NBCC",
     "ticker": "NBCC.NS",
@@ -2998,5 +2983,20 @@
     "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
     "judge_verdict": "AVOID",
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
+  },
+  {
+    "timestamp": "2026-12-08T06:16:59.974121+00:00",
+    "symbol": "NIFTY",
+    "ticker": "^NSEI",
+    "scout_stance": "moderate",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 8.85,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_CE",
+    "reasoning": "Consensus Approved (8.85/10): Bull Conviction 7.8 vs Bear Risk 2.0."
   }
 ]
