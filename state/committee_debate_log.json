@@ -1,20 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14T06:34:25.221072+00:00",
-    "symbol": "BPCL",
-    "ticker": "BPCL.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
-    "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
-  },
-  {
     "timestamp": "2026-12-14T06:34:26.017530+00:00",
     "symbol": "GAIL",
     "ticker": "GAIL.NS",
@@ -2998,5 +2983,20 @@
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "SCALP_PE",
     "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
+  },
+  {
+    "timestamp": "2026-12-14T07:32:10.715536+00:00",
+    "symbol": "NIFTY",
+    "ticker": "^NSEI",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 6.88,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.88/10)."
   }
 ]
