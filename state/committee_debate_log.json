@@ -1,20 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15T08:07:53.268789+00:00",
-    "symbol": "SYNGENE",
-    "ticker": "SYNGENE.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.21,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
-  },
-  {
     "timestamp": "2026-12-15T08:07:54.326320+00:00",
     "symbol": "APOLLOHOSP",
     "ticker": "APOLLOHOSP.NS",
@@ -2998,5 +2983,20 @@
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "SCALP_PE",
     "reasoning": "Consensus Approved (8.82/10): Bull Conviction 2.8 vs Bear Risk 6.8."
+  },
+  {
+    "timestamp": "2026-12-15T08:32:18.646971+00:00",
+    "symbol": "NIFTY",
+    "ticker": "^NSEI",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 7.19,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Consensus Approved (7.19/10): Bull Conviction 3.8 vs Bear Risk 5.1."
   }
 ]
