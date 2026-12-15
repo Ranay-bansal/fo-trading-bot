@@ -1,35 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15T04:48:54.221249+00:00",
-    "symbol": "INDIACEM",
-    "ticker": "INDIACEM.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 8.3,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_PE",
-    "reasoning": "Consensus Approved (8.3/10): Bull Conviction 3.5 vs Bear Risk 6.0."
-  },
-  {
-    "timestamp": "2026-12-15T04:48:54.918726+00:00",
-    "symbol": "NBCC",
-    "ticker": "NBCC.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.93,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.93/10)."
-  },
-  {
     "timestamp": "2026-12-15T04:48:55.535057+00:00",
     "symbol": "RVNL",
     "ticker": "RVNL.NS",
@@ -2998,5 +2968,35 @@
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
+  },
+  {
+    "timestamp": "2026-12-15T05:02:11.262737+00:00",
+    "symbol": "NIFTY",
+    "ticker": "^NSEI",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.77,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Consensus Approved (8.77/10): Bull Conviction 1.6 vs Bear Risk 7.3."
+  },
+  {
+    "timestamp": "2026-12-15T05:02:12.240944+00:00",
+    "symbol": "BANKNIFTY",
+    "ticker": "^NSEBANK",
+    "scout_stance": "moderate",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.77,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_PE",
+    "reasoning": "Consensus Approved (8.77/10): Bull Conviction 1.6 vs Bear Risk 7.3."
   }
 ]
