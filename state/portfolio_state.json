@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-15T23:51:05.338443Z",
+  "last_updated": "2026-12-16T00:13:53.281753Z",
   "pool_total": 543292.2699999999,
   "pool_available": 543292.2699999999,
   "pool_deployed": 0.0,
-  "daily_pnl_inr": -22981.079999999994,
-  "daily_pnl_pct": -4.6,
+  "daily_pnl_inr": 0.0,
+  "daily_pnl_pct": 0.0,
   "total_brokerage_paid_inr": 49026.55000000001,
-  "trades_today": 117,
+  "trades_today": 0,
   "open_positions": [],
   "kill_switch_active": false,
   "kill_switch_reason": null,
-  "last_run_date": "2026-12-15"
+  "last_run_date": "2026-12-16"
 }
