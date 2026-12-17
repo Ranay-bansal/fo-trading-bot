@@ -1,6 +1,6 @@
 [
   {
-    "timestamp": "2026-12-17T05:36:18.686237+00:00",
+    "timestamp": "2026-12-17T05:49:52.725735+00:00",
     "symbol": "INDIACEM",
     "ticker": "INDIACEM.NS",
     "scout_stance": "neutral",
@@ -15,55 +15,25 @@
     "reasoning": "Bearish Downside Consensus Approved (6.11/10)."
   },
   {
-    "timestamp": "2026-12-17T05:36:20.060346+00:00",
+    "timestamp": "2026-12-17T05:49:53.420105+00:00",
     "symbol": "NBCC",
     "ticker": "NBCC.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 7.58,
+    "bull_stance": "bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 5.96,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_PE",
-    "reasoning": "Consensus Approved (7.58/10): Bull Conviction 2.6 vs Bear Risk 6.0."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:36:21.385903+00:00",
+    "timestamp": "2026-12-17T05:49:54.051089+00:00",
     "symbol": "RVNL",
     "ticker": "RVNL.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
-    "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
-  },
-  {
-    "timestamp": "2026-12-17T05:36:22.767170+00:00",
-    "symbol": "IRCON",
-    "ticker": "IRCON.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
-    "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
-  },
-  {
-    "timestamp": "2026-12-17T05:36:24.393180+00:00",
-    "symbol": "PVRINOX",
-    "ticker": "PVRINOX.NS",
-    "scout_stance": "neutral",
+    "scout_stance": "high_conviction",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
@@ -72,10 +42,40 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "SCALP_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.5 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:36:25.856865+00:00",
+    "timestamp": "2026-12-17T05:49:54.923120+00:00",
+    "symbol": "IRCON",
+    "ticker": "IRCON.NS",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
+  },
+  {
+    "timestamp": "2026-12-17T05:49:55.901376+00:00",
+    "symbol": "PVRINOX",
+    "ticker": "PVRINOX.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 9.34,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "SCALP_CE",
+    "reasoning": "Consensus Approved (9.34/10): Bull Conviction 8.0 vs Bear Risk 1.7."
+  },
+  {
+    "timestamp": "2026-12-17T05:49:56.484231+00:00",
     "symbol": "SUNTV",
     "ticker": "SUNTV.NS",
     "scout_stance": "neutral",
@@ -90,7 +90,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:36:27.248277+00:00",
+    "timestamp": "2026-12-17T05:49:57.178253+00:00",
     "symbol": "ZEEL",
     "ticker": "ZEEL.NS",
     "scout_stance": "neutral",
@@ -105,7 +105,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:36:29.238692+00:00",
+    "timestamp": "2026-12-17T05:49:57.919135+00:00",
     "symbol": "EXIDEIND",
     "ticker": "EXIDEIND.NS",
     "scout_stance": "neutral",
@@ -117,10 +117,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "SCALP_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:36:30.576525+00:00",
+    "timestamp": "2026-12-17T05:49:58.657079+00:00",
     "symbol": "HAVELLS",
     "ticker": "HAVELLS.NS",
     "scout_stance": "neutral",
@@ -135,25 +135,25 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:36:31.707205+00:00",
+    "timestamp": "2026-12-17T05:49:59.432022+00:00",
     "symbol": "CROMPTON",
     "ticker": "CROMPTON.NS",
     "scout_stance": "high_conviction",
-    "tech_stance": "bullish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
+    "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 8.85,
+    "consensus_score": 6.68,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_CE",
-    "reasoning": "Consensus Approved (8.85/10): Bull Conviction 8.2 vs Bear Risk 2.1."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 6.68/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:36:33.351459+00:00",
+    "timestamp": "2026-12-17T05:50:00.146177+00:00",
     "symbol": "VOLTAS",
     "ticker": "VOLTAS.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
@@ -162,70 +162,70 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "SCALP_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:36:34.922120+00:00",
+    "timestamp": "2026-12-17T05:50:00.838965+00:00",
     "symbol": "BLUESTARCO",
     "ticker": "BLUESTARCO.NS",
     "scout_stance": "high_conviction",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 8.85,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_CE",
-    "reasoning": "Consensus Approved (8.85/10): Bull Conviction 8.2 vs Bear Risk 2.1."
-  },
-  {
-    "timestamp": "2026-12-17T05:36:36.506046+00:00",
-    "symbol": "ASTRAL",
-    "ticker": "ASTRAL.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
     "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 7.17,
+    "consensus_score": 6.68,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_CE",
-    "reasoning": "Consensus Approved (7.17/10): Bull Conviction 6.7 vs Bear Risk 2.4."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 6.68/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:36:37.786555+00:00",
+    "timestamp": "2026-12-17T05:50:01.548660+00:00",
+    "symbol": "ASTRAL",
+    "ticker": "ASTRAL.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "neutral",
+    "news_stance": "neutral",
+    "bull_stance": "bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 5.96,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:02.235923+00:00",
     "symbol": "SUPREMEIND",
     "ticker": "SUPREMEIND.NS",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 9.35,
+    "fact_checker_approved": true,
+    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
+    "judge_verdict": "AVOID",
+    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:02.865054+00:00",
+    "symbol": "KEI",
+    "ticker": "KEI.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.85,
+    "bear_stance": "low_risk",
+    "consensus_score": 6.11,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "SCALP_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.85/10)."
+    "reasoning": "Bearish Downside Consensus Approved (6.11/10)."
   },
   {
-    "timestamp": "2026-12-17T05:36:39.076956+00:00",
-    "symbol": "KEI",
-    "ticker": "KEI.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "neutral",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 4.97,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 4.97/10 below execution threshold 7.0."
-  },
-  {
-    "timestamp": "2026-12-17T05:36:40.222818+00:00",
+    "timestamp": "2026-12-17T05:50:03.941774+00:00",
     "symbol": "SUZLON",
     "ticker": "SUZLON.NS",
     "scout_stance": "neutral",
@@ -240,37 +240,37 @@
     "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:36:41.551322+00:00",
+    "timestamp": "2026-12-17T05:50:04.783499+00:00",
     "symbol": "CESC",
     "ticker": "CESC.NS",
     "scout_stance": "neutral",
     "tech_stance": "neutral",
     "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
+    "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 4.71,
+    "consensus_score": 5.96,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 4.71/10 below execution threshold 7.0."
+    "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:36:43.025196+00:00",
+    "timestamp": "2026-12-17T05:50:05.466027+00:00",
     "symbol": "NHPC",
     "ticker": "NHPC.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 7.58,
+    "bull_stance": "bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 5.96,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "SCALP_PE",
-    "reasoning": "Consensus Approved (7.58/10): Bull Conviction 2.6 vs Bear Risk 6.0."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:36:44.427982+00:00",
+    "timestamp": "2026-12-17T05:50:06.198909+00:00",
     "symbol": "SJVN",
     "ticker": "SJVN.NS",
     "scout_stance": "neutral",
@@ -285,22 +285,22 @@
     "reasoning": "Consensus Approved (7.17/10): Bull Conviction 6.7 vs Bear Risk 2.4."
   },
   {
-    "timestamp": "2026-12-17T05:37:26.986989+00:00",
+    "timestamp": "2026-12-17T05:50:40.047272+00:00",
     "symbol": "NIFTY",
     "ticker": "^NSEI",
     "scout_stance": "moderate",
-    "tech_stance": "neutral",
+    "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 5.46,
+    "consensus_score": 7.65,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 5.46/10 below execution threshold 7.0."
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (7.65/10): Bull Conviction 7.1 vs Bear Risk 2.4."
   },
   {
-    "timestamp": "2026-12-17T05:37:28.188393+00:00",
+    "timestamp": "2026-12-17T05:50:40.838430+00:00",
     "symbol": "BANKNIFTY",
     "ticker": "^NSEBANK",
     "scout_stance": "moderate",
@@ -315,22 +315,22 @@
     "reasoning": "Consensus Approved (8.85/10): Bull Conviction 7.8 vs Bear Risk 2.0."
   },
   {
-    "timestamp": "2026-12-17T05:37:29.299374+00:00",
+    "timestamp": "2026-12-17T05:50:41.444779+00:00",
     "symbol": "FINNIFTY",
     "ticker": "NIFTY_FIN_SERVICE.NS",
     "scout_stance": "moderate",
     "tech_stance": "bullish",
     "news_stance": "neutral",
-    "bull_stance": "bullish",
+    "bull_stance": "strong_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 7.89,
+    "consensus_score": 8.85,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (7.89/10): Bull Conviction 7.2 vs Bear Risk 2.3."
+    "reasoning": "Consensus Approved (8.85/10): Bull Conviction 7.8 vs Bear Risk 2.0."
   },
   {
-    "timestamp": "2026-12-17T05:37:30.452310+00:00",
+    "timestamp": "2026-12-17T05:50:42.049323+00:00",
     "symbol": "MIDCPNIFTY",
     "ticker": "NIFTY_MID_SELECT.NS",
     "scout_stance": "moderate",
@@ -345,7 +345,7 @@
     "reasoning": "Consensus score 6.2/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:37:31.889211+00:00",
+    "timestamp": "2026-12-17T05:50:42.740272+00:00",
     "symbol": "NIFTYNXT50",
     "ticker": "^NSMIDCP",
     "scout_stance": "moderate",
@@ -353,31 +353,16 @@
     "news_stance": "neutral",
     "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 5.21,
+    "consensus_score": 6.44,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 5.21/10 below execution threshold 7.0."
+    "reasoning": "Consensus score 6.44/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:37:32.996685+00:00",
+    "timestamp": "2026-12-17T05:50:43.443788+00:00",
     "symbol": "RELIANCE",
     "ticker": "RELIANCE.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.53,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
-  },
-  {
-    "timestamp": "2026-12-17T05:37:34.291471+00:00",
-    "symbol": "TCS",
-    "ticker": "TCS.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
@@ -390,22 +375,37 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:37:35.598255+00:00",
+    "timestamp": "2026-12-17T05:50:44.043906+00:00",
+    "symbol": "TCS",
+    "ticker": "TCS.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.53,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:44.644204+00:00",
     "symbol": "INFY",
     "ticker": "INFY.NS",
     "scout_stance": "neutral",
-    "tech_stance": "neutral",
+    "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 4.71,
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.53,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 4.71/10 below execution threshold 7.0."
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
   },
   {
-    "timestamp": "2026-12-17T05:37:36.974090+00:00",
+    "timestamp": "2026-12-17T05:50:45.236160+00:00",
     "symbol": "HDFCBANK",
     "ticker": "HDFCBANK.NS",
     "scout_stance": "neutral",
@@ -417,27 +417,12 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
   },
   {
-    "timestamp": "2026-12-17T05:37:38.136413+00:00",
+    "timestamp": "2026-12-17T05:50:45.743307+00:00",
     "symbol": "ICICIBANK",
     "ticker": "ICICIBANK.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
-  },
-  {
-    "timestamp": "2026-12-17T05:37:39.287000+00:00",
-    "symbol": "SBIN",
-    "ticker": "SBIN.NS",
     "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
@@ -450,7 +435,22 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:37:40.591423+00:00",
+    "timestamp": "2026-12-17T05:50:46.339199+00:00",
+    "symbol": "SBIN",
+    "ticker": "SBIN.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:46.946670+00:00",
     "symbol": "AXISBANK",
     "ticker": "AXISBANK.NS",
     "scout_stance": "neutral",
@@ -462,25 +462,25 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:37:41.887398+00:00",
+    "timestamp": "2026-12-17T05:50:47.542226+00:00",
     "symbol": "KOTAKBANK",
     "ticker": "KOTAKBANK.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 7.47,
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.53,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (7.47/10): Bull Conviction 2.8 vs Bear Risk 5.8."
+    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
   },
   {
-    "timestamp": "2026-12-17T05:37:43.039147+00:00",
+    "timestamp": "2026-12-17T05:50:48.142374+00:00",
     "symbol": "LT",
     "ticker": "LT.NS",
     "scout_stance": "neutral",
@@ -492,10 +492,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:37:44.217224+00:00",
+    "timestamp": "2026-12-17T05:50:48.743038+00:00",
     "symbol": "ITC",
     "ticker": "ITC.NS",
     "scout_stance": "high_conviction",
@@ -510,22 +510,22 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:37:45.374350+00:00",
+    "timestamp": "2026-12-17T05:50:49.438558+00:00",
     "symbol": "HINDUNILVR",
     "ticker": "HINDUNILVR.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bullish",
+    "tech_stance": "bearish",
     "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
+    "bull_stance": "cautious_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 9.1,
+    "consensus_score": 6.11,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.11/10)."
   },
   {
-    "timestamp": "2026-12-17T05:37:46.740309+00:00",
+    "timestamp": "2026-12-17T05:50:50.147367+00:00",
     "symbol": "BHARTIARTL",
     "ticker": "BHARTIARTL.NS",
     "scout_stance": "neutral",
@@ -537,10 +537,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.2 vs Bear Risk 1.1."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:37:47.986046+00:00",
+    "timestamp": "2026-12-17T05:50:50.945978+00:00",
     "symbol": "BAJFINANCE",
     "ticker": "BAJFINANCE.NS",
     "scout_stance": "neutral",
@@ -548,14 +548,14 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.21,
+    "consensus_score": 6.32,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
+    "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
   },
   {
-    "timestamp": "2026-12-17T05:37:49.058778+00:00",
+    "timestamp": "2026-12-17T05:50:51.641623+00:00",
     "symbol": "BAJAJFINSV",
     "ticker": "BAJAJFINSV.NS",
     "scout_stance": "neutral",
@@ -570,22 +570,22 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:37:50.169380+00:00",
+    "timestamp": "2026-12-17T05:50:52.235785+00:00",
     "symbol": "MARUTI",
     "ticker": "MARUTI.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.32,
+    "bear_stance": "low_risk",
+    "consensus_score": 4.71,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 4.71/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:37:51.287653+00:00",
+    "timestamp": "2026-12-17T05:50:52.743288+00:00",
     "symbol": "TATASTEEL",
     "ticker": "TATASTEEL.NS",
     "scout_stance": "neutral",
@@ -600,39 +600,144 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:37:52.347334+00:00",
+    "timestamp": "2026-12-17T05:50:53.441036+00:00",
     "symbol": "HINDALCO",
     "ticker": "HINDALCO.NS",
     "scout_stance": "high_conviction",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 9.35,
+    "bear_stance": "moderate_risk",
+    "consensus_score": 7.57,
     "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (7.57/10): Bull Conviction 4.5 vs Bear Risk 5.0."
   },
   {
-    "timestamp": "2026-12-17T05:37:53.488997+00:00",
+    "timestamp": "2026-12-17T05:50:54.138112+00:00",
     "symbol": "JSWSTEEL",
     "ticker": "JSWSTEEL.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
+    "bear_stance": "moderate_risk",
+    "consensus_score": 6.85,
     "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.85/10)."
   },
   {
-    "timestamp": "2026-12-17T05:37:54.787896+00:00",
+    "timestamp": "2026-12-17T05:50:54.736013+00:00",
     "symbol": "SUNPHARMA",
     "ticker": "SUNPHARMA.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 7.58,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (7.58/10): Bull Conviction 2.6 vs Bear Risk 6.0."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:55.247026+00:00",
+    "symbol": "CIPLA",
+    "ticker": "CIPLA.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 8.37,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (8.37/10): Bull Conviction 7.4 vs Bear Risk 2.0."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:55.840429+00:00",
+    "symbol": "DRREDDY",
+    "ticker": "DRREDDY.NS",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 9.09,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (9.09/10): Bull Conviction 8.3 vs Bear Risk 2.0."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:56.440282+00:00",
+    "symbol": "TITAN",
+    "ticker": "TITAN.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 8.11,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:57.038547+00:00",
+    "symbol": "ASIANPAINT",
+    "ticker": "ASIANPAINT.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:57.656502+00:00",
+    "symbol": "NESTLEIND",
+    "ticker": "NESTLEIND.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.53,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "AVOID",
+    "reasoning": "Cost Gate friction: Expected gain \u20b9109.88 < Min required \u20b9160.15."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:58.238915+00:00",
+    "symbol": "WIPRO",
+    "ticker": "WIPRO.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.5 vs Bear Risk 0.9."
+  },
+  {
+    "timestamp": "2026-12-17T05:50:58.835498+00:00",
+    "symbol": "HCLTECH",
+    "ticker": "HCLTECH.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
@@ -645,112 +750,7 @@
     "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
   },
   {
-    "timestamp": "2026-12-17T05:37:55.920688+00:00",
-    "symbol": "CIPLA",
-    "ticker": "CIPLA.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "neutral",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 4.97,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 4.97/10 below execution threshold 7.0."
-  },
-  {
-    "timestamp": "2026-12-17T05:37:57.386993+00:00",
-    "symbol": "DRREDDY",
-    "ticker": "DRREDDY.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 8.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.0/10): Bull Conviction 2.0 vs Bear Risk 6.6."
-  },
-  {
-    "timestamp": "2026-12-17T05:37:58.485378+00:00",
-    "symbol": "TITAN",
-    "ticker": "TITAN.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.32,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
-  },
-  {
-    "timestamp": "2026-12-17T05:37:59.689748+00:00",
-    "symbol": "ASIANPAINT",
-    "ticker": "ASIANPAINT.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
-  },
-  {
-    "timestamp": "2026-12-17T05:38:00.799204+00:00",
-    "symbol": "NESTLEIND",
-    "ticker": "NESTLEIND.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
-    "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
-  },
-  {
-    "timestamp": "2026-12-17T05:38:01.957876+00:00",
-    "symbol": "WIPRO",
-    "ticker": "WIPRO.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
-  },
-  {
-    "timestamp": "2026-12-17T05:38:03.135661+00:00",
-    "symbol": "HCLTECH",
-    "ticker": "HCLTECH.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.74,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.74/10)."
-  },
-  {
-    "timestamp": "2026-12-17T05:38:04.187351+00:00",
+    "timestamp": "2026-12-17T05:50:59.456304+00:00",
     "symbol": "NTPC",
     "ticker": "NTPC.NS",
     "scout_stance": "neutral",
@@ -765,7 +765,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
   },
   {
-    "timestamp": "2026-12-17T05:38:05.489425+00:00",
+    "timestamp": "2026-12-17T05:51:00.826598+00:00",
     "symbol": "POWERGRID",
     "ticker": "POWERGRID.NS",
     "scout_stance": "neutral",
@@ -777,10 +777,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
   },
   {
-    "timestamp": "2026-12-17T05:38:06.839937+00:00",
+    "timestamp": "2026-12-17T05:51:02.105450+00:00",
     "symbol": "ONGC",
     "ticker": "ONGC.NS",
     "scout_stance": "neutral",
@@ -788,14 +788,14 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.32,
+    "consensus_score": 8.11,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
+    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:38:08.188283+00:00",
+    "timestamp": "2026-12-17T05:51:03.017268+00:00",
     "symbol": "COALINDIA",
     "ticker": "COALINDIA.NS",
     "scout_stance": "neutral",
@@ -810,7 +810,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:38:09.315290+00:00",
+    "timestamp": "2026-12-17T05:51:04.041411+00:00",
     "symbol": "ADANIENT",
     "ticker": "ADANIENT.NS",
     "scout_stance": "high_conviction",
@@ -818,14 +818,14 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 7.46,
+    "consensus_score": 7.36,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (7.46/10): Bull Conviction 4.7 vs Bear Risk 4.8."
+    "reasoning": "Consensus Approved (7.36/10): Bull Conviction 4.8 vs Bear Risk 4.7."
   },
   {
-    "timestamp": "2026-12-17T05:38:10.469261+00:00",
+    "timestamp": "2026-12-17T05:51:04.890706+00:00",
     "symbol": "ADANIPORTS",
     "ticker": "ADANIPORTS.NS",
     "scout_stance": "neutral",
@@ -833,14 +833,14 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
+    "consensus_score": 8.53,
     "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
   },
   {
-    "timestamp": "2026-12-17T05:38:11.623123+00:00",
+    "timestamp": "2026-12-17T05:51:05.989943+00:00",
     "symbol": "ULTRACEMCO",
     "ticker": "ULTRACEMCO.NS",
     "scout_stance": "neutral",
@@ -848,14 +848,14 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.32,
+    "consensus_score": 8.11,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
+    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:38:12.805837+00:00",
+    "timestamp": "2026-12-17T05:51:07.156200+00:00",
     "symbol": "GRASIM",
     "ticker": "GRASIM.NS",
     "scout_stance": "neutral",
@@ -870,7 +870,7 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:14.137203+00:00",
+    "timestamp": "2026-12-17T05:51:08.281345+00:00",
     "symbol": "INDUSINDBK",
     "ticker": "INDUSINDBK.NS",
     "scout_stance": "neutral",
@@ -882,10 +882,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:38:15.486678+00:00",
+    "timestamp": "2026-12-17T05:51:09.319823+00:00",
     "symbol": "HAL",
     "ticker": "HAL.NS",
     "scout_stance": "neutral",
@@ -900,7 +900,7 @@
     "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:38:16.626561+00:00",
+    "timestamp": "2026-12-17T05:51:10.229957+00:00",
     "symbol": "BEL",
     "ticker": "BEL.NS",
     "scout_stance": "neutral",
@@ -915,22 +915,22 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:17.871520+00:00",
+    "timestamp": "2026-12-17T05:51:11.287480+00:00",
     "symbol": "BHEL",
     "ticker": "BHEL.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 8.3,
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.53,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.3/10): Bull Conviction 3.5 vs Bear Risk 6.0."
+    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
   },
   {
-    "timestamp": "2026-12-17T05:38:18.935557+00:00",
+    "timestamp": "2026-12-17T05:51:12.239794+00:00",
     "symbol": "SIEMENS",
     "ticker": "SIEMENS.NS",
     "scout_stance": "high_conviction",
@@ -945,7 +945,7 @@
     "reasoning": "Consensus Approved (8.3/10): Bull Conviction 3.5 vs Bear Risk 6.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:20.144094+00:00",
+    "timestamp": "2026-12-17T05:51:13.088727+00:00",
     "symbol": "ABB",
     "ticker": "ABB.NS",
     "scout_stance": "high_conviction",
@@ -960,10 +960,10 @@
     "reasoning": "Consensus Approved (8.3/10): Bull Conviction 3.5 vs Bear Risk 6.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:21.353975+00:00",
+    "timestamp": "2026-12-17T05:51:14.019735+00:00",
     "symbol": "POLYCAB",
     "ticker": "POLYCAB.NS",
-    "scout_stance": "neutral",
+    "scout_stance": "high_conviction",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
@@ -972,25 +972,25 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.1 vs Bear Risk 1.6."
   },
   {
-    "timestamp": "2026-12-17T05:38:22.686893+00:00",
+    "timestamp": "2026-12-17T05:51:15.086709+00:00",
     "symbol": "M&M",
     "ticker": "M&M.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "high_bear_risk",
-    "consensus_score": 9.35,
+    "consensus_score": 8.63,
     "fact_checker_approved": true,
     "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
     "judge_verdict": "AVOID",
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:23.831051+00:00",
+    "timestamp": "2026-12-17T05:51:16.101334+00:00",
     "symbol": "EICHERMOT",
     "ticker": "EICHERMOT.NS",
     "scout_stance": "neutral",
@@ -1005,37 +1005,37 @@
     "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:25.195485+00:00",
+    "timestamp": "2026-12-17T05:51:17.042127+00:00",
     "symbol": "HEROMOTOCO",
     "ticker": "HEROMOTOCO.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.32,
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.63,
     "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
+    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
+    "judge_verdict": "AVOID",
+    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:26.686251+00:00",
+    "timestamp": "2026-12-17T05:51:18.100546+00:00",
     "symbol": "VEDL",
     "ticker": "VEDL.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 8.11,
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.63,
     "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
+    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
+    "judge_verdict": "AVOID",
+    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:27.822909+00:00",
+    "timestamp": "2026-12-17T05:51:18.972019+00:00",
     "symbol": "RECLTD",
     "ticker": "RECLTD.NS",
     "scout_stance": "neutral",
@@ -1047,13 +1047,13 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:28.994468+00:00",
+    "timestamp": "2026-12-17T05:51:19.885069+00:00",
     "symbol": "PFC",
     "ticker": "PFC.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
@@ -1062,10 +1062,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.7 vs Bear Risk 1.3."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:30.389871+00:00",
+    "timestamp": "2026-12-17T05:51:20.770980+00:00",
     "symbol": "TRENT",
     "ticker": "TRENT.NS",
     "scout_stance": "high_conviction",
@@ -1077,10 +1077,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.7 vs Bear Risk 1.3."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
   },
   {
-    "timestamp": "2026-12-17T05:38:31.596910+00:00",
+    "timestamp": "2026-12-17T05:51:21.735593+00:00",
     "symbol": "SHREECEM",
     "ticker": "SHREECEM.NS",
     "scout_stance": "high_conviction",
@@ -1095,10 +1095,10 @@
     "reasoning": "Consensus Approved (8.82/10): Bull Conviction 2.8 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:38:32.789113+00:00",
+    "timestamp": "2026-12-17T05:51:22.758314+00:00",
     "symbol": "BANDHANBNK",
     "ticker": "BANDHANBNK.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
@@ -1107,57 +1107,42 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:38:33.872745+00:00",
+    "timestamp": "2026-12-17T05:51:23.674113+00:00",
     "symbol": "PNB",
     "ticker": "PNB.NS",
     "scout_stance": "neutral",
-    "tech_stance": "neutral",
+    "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 4.97,
+    "bear_stance": "moderate_risk",
+    "consensus_score": 6.21,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 4.97/10 below execution threshold 7.0."
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:34.996368+00:00",
+    "timestamp": "2026-12-17T05:51:24.571858+00:00",
     "symbol": "CANBK",
     "ticker": "CANBK.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bullish",
+    "tech_stance": "bearish",
     "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 9.34,
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 6.21,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (9.34/10): Bull Conviction 8.0 vs Bear Risk 1.7."
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:36.305170+00:00",
+    "timestamp": "2026-12-17T05:51:25.497146+00:00",
     "symbol": "BANKBARODA",
     "ticker": "BANKBARODA.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
-  },
-  {
-    "timestamp": "2026-12-17T05:38:37.459898+00:00",
-    "symbol": "TECHM",
-    "ticker": "TECHM.NS",
     "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
@@ -1170,7 +1155,22 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:38.621531+00:00",
+    "timestamp": "2026-12-17T05:51:26.392314+00:00",
+    "symbol": "TECHM",
+    "ticker": "TECHM.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
+  },
+  {
+    "timestamp": "2026-12-17T05:51:27.353856+00:00",
     "symbol": "MPHASIS",
     "ticker": "MPHASIS.NS",
     "scout_stance": "neutral",
@@ -1185,22 +1185,22 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:38:39.675434+00:00",
+    "timestamp": "2026-12-17T05:51:28.606389+00:00",
     "symbol": "PERSISTENT",
     "ticker": "PERSISTENT.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.53,
+    "bear_stance": "low_risk",
+    "consensus_score": 4.71,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 4.71/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:40.797087+00:00",
+    "timestamp": "2026-12-17T05:51:29.538793+00:00",
     "symbol": "MOTHERSON",
     "ticker": "MOTHERSON.NS",
     "scout_stance": "neutral",
@@ -1215,7 +1215,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:41.988489+00:00",
+    "timestamp": "2026-12-17T05:51:30.525151+00:00",
     "symbol": "BOSCHLTD",
     "ticker": "BOSCHLTD.NS",
     "scout_stance": "neutral",
@@ -1223,14 +1223,14 @@
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 10.0,
+    "consensus_score": 9.1,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.4 vs Bear Risk 1.5."
+    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
   },
   {
-    "timestamp": "2026-12-17T05:38:43.289807+00:00",
+    "timestamp": "2026-12-17T05:51:31.538009+00:00",
     "symbol": "TVSMOTOR",
     "ticker": "TVSMOTOR.NS",
     "scout_stance": "neutral",
@@ -1242,10 +1242,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:44.695230+00:00",
+    "timestamp": "2026-12-17T05:51:32.439700+00:00",
     "symbol": "BAJAJ-AUTO",
     "ticker": "BAJAJ-AUTO.NS",
     "scout_stance": "neutral",
@@ -1260,7 +1260,7 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:46.100408+00:00",
+    "timestamp": "2026-12-17T05:51:33.375970+00:00",
     "symbol": "ESCORTS",
     "ticker": "ESCORTS.NS",
     "scout_stance": "neutral",
@@ -1275,22 +1275,22 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:47.486133+00:00",
+    "timestamp": "2026-12-17T05:51:34.277936+00:00",
     "symbol": "ASHOKLEY",
     "ticker": "ASHOKLEY.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bearish",
+    "scout_stance": "neutral",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 7.04,
+    "bull_stance": "bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 5.96,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (7.04/10): Bull Conviction 5.3 vs Bear Risk 4.2."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:48.493321+00:00",
+    "timestamp": "2026-12-17T05:51:35.168669+00:00",
     "symbol": "APOLLOTYRE",
     "ticker": "APOLLOTYRE.NS",
     "scout_stance": "neutral",
@@ -1305,22 +1305,22 @@
     "reasoning": "Consensus Approved (8.0/10): Bull Conviction 2.0 vs Bear Risk 6.6."
   },
   {
-    "timestamp": "2026-12-17T05:38:49.623640+00:00",
+    "timestamp": "2026-12-17T05:51:36.296013+00:00",
     "symbol": "BHARATFORG",
     "ticker": "BHARATFORG.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bullish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
+    "bull_stance": "cautious_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 9.1,
+    "consensus_score": 4.97,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 4.97/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:50.787468+00:00",
+    "timestamp": "2026-12-17T05:51:37.176569+00:00",
     "symbol": "MRF",
     "ticker": "MRF.NS",
     "scout_stance": "neutral",
@@ -1328,44 +1328,44 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.63,
+    "consensus_score": 7.16,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.63/10)."
+    "reasoning": "Consensus Approved (7.16/10): Bull Conviction 3.2 vs Bear Risk 5.4."
   },
   {
-    "timestamp": "2026-12-17T05:38:51.885776+00:00",
+    "timestamp": "2026-12-17T05:51:38.456652+00:00",
     "symbol": "PAYTM",
     "ticker": "PAYTM.NS",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 6.93,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.93/10)."
+  },
+  {
+    "timestamp": "2026-12-17T05:51:39.599235+00:00",
+    "symbol": "NYKAA",
+    "ticker": "NYKAA.NS",
     "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 8.13,
+    "consensus_score": 6.93,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (8.13/10): Bull Conviction 7.2 vs Bear Risk 2.1."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 6.93/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:52.951837+00:00",
-    "symbol": "NYKAA",
-    "ticker": "NYKAA.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.5."
-  },
-  {
-    "timestamp": "2026-12-17T05:38:53.985922+00:00",
+    "timestamp": "2026-12-17T05:51:40.591061+00:00",
     "symbol": "DELHIVERY",
     "ticker": "DELHIVERY.NS",
     "scout_stance": "neutral",
@@ -1373,29 +1373,29 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.74,
+    "consensus_score": 6.21,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.74/10)."
+    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
   },
   {
-    "timestamp": "2026-12-17T05:38:55.189684+00:00",
+    "timestamp": "2026-12-17T05:51:41.553445+00:00",
     "symbol": "SAIL",
     "ticker": "SAIL.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 8.11,
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.53,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
+    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
   },
   {
-    "timestamp": "2026-12-17T05:38:56.500364+00:00",
+    "timestamp": "2026-12-17T05:51:42.507115+00:00",
     "symbol": "NMDC",
     "ticker": "NMDC.NS",
     "scout_stance": "neutral",
@@ -1410,37 +1410,37 @@
     "reasoning": "Consensus score 4.97/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:38:57.686459+00:00",
+    "timestamp": "2026-12-17T05:51:43.419616+00:00",
     "symbol": "NATIONALUM",
     "ticker": "NATIONALUM.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.53,
+    "bear_stance": "moderate_risk",
+    "consensus_score": 8.11,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
+    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:38:58.988288+00:00",
+    "timestamp": "2026-12-17T05:51:44.227888+00:00",
     "symbol": "JINDALSTEL",
     "ticker": "JINDALSTEL.NS",
-    "scout_stance": "neutral",
+    "scout_stance": "high_conviction",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
+    "consensus_score": 9.35,
     "fact_checker_approved": true,
     "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
     "judge_verdict": "AVOID",
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:39:00.121510+00:00",
+    "timestamp": "2026-12-17T05:51:45.127211+00:00",
     "symbol": "APLAPOLLO",
     "ticker": "APLAPOLLO.NS",
     "scout_stance": "high_conviction",
@@ -1452,25 +1452,25 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:01.328204+00:00",
+    "timestamp": "2026-12-17T05:51:45.938894+00:00",
     "symbol": "IRFC",
     "ticker": "IRFC.NS",
-    "scout_stance": "neutral",
+    "scout_stance": "high_conviction",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 9.1,
+    "consensus_score": 9.81,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
+    "reasoning": "Consensus Approved (9.81/10): Bull Conviction 8.8 vs Bear Risk 1.8."
   },
   {
-    "timestamp": "2026-12-17T05:39:02.686631+00:00",
+    "timestamp": "2026-12-17T05:51:46.818099+00:00",
     "symbol": "IRCTC",
     "ticker": "IRCTC.NS",
     "scout_stance": "neutral",
@@ -1485,7 +1485,7 @@
     "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
   },
   {
-    "timestamp": "2026-12-17T05:39:03.903219+00:00",
+    "timestamp": "2026-12-17T05:51:47.742028+00:00",
     "symbol": "CONCOR",
     "ticker": "CONCOR.NS",
     "scout_stance": "neutral",
@@ -1497,10 +1497,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.5 vs Bear Risk 0.9."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:05.360533+00:00",
+    "timestamp": "2026-12-17T05:51:48.796245+00:00",
     "symbol": "PIDILITIND",
     "ticker": "PIDILITIND.NS",
     "scout_stance": "high_conviction",
@@ -1508,14 +1508,14 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 7.77,
+    "consensus_score": 8.2,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (7.77/10): Bull Conviction 4.2 vs Bear Risk 5.2."
+    "reasoning": "Consensus Approved (8.2/10): Bull Conviction 3.6 vs Bear Risk 5.8."
   },
   {
-    "timestamp": "2026-12-17T05:39:06.310653+00:00",
+    "timestamp": "2026-12-17T05:51:49.820264+00:00",
     "symbol": "BERGEPAINT",
     "ticker": "BERGEPAINT.NS",
     "scout_stance": "neutral",
@@ -1530,7 +1530,7 @@
     "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
   },
   {
-    "timestamp": "2026-12-17T05:39:07.508087+00:00",
+    "timestamp": "2026-12-17T05:51:50.687916+00:00",
     "symbol": "UPL",
     "ticker": "UPL.NS",
     "scout_stance": "neutral",
@@ -1545,7 +1545,7 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:39:08.753889+00:00",
+    "timestamp": "2026-12-17T05:51:51.598959+00:00",
     "symbol": "PIIND",
     "ticker": "PIIND.NS",
     "scout_stance": "neutral",
@@ -1553,17 +1553,17 @@
     "news_stance": "neutral",
     "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 8.13,
+    "consensus_score": 7.89,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (8.13/10): Bull Conviction 7.2 vs Bear Risk 2.1."
+    "reasoning": "Consensus Approved (7.89/10): Bull Conviction 7.1 vs Bear Risk 2.2."
   },
   {
-    "timestamp": "2026-12-17T05:39:09.919141+00:00",
+    "timestamp": "2026-12-17T05:51:52.561470+00:00",
     "symbol": "SRF",
     "ticker": "SRF.NS",
-    "scout_stance": "neutral",
+    "scout_stance": "high_conviction",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
@@ -1572,10 +1572,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:11.090513+00:00",
+    "timestamp": "2026-12-17T05:51:53.493439+00:00",
     "symbol": "NAVINFLUOR",
     "ticker": "NAVINFLUOR.NS",
     "scout_stance": "neutral",
@@ -1590,7 +1590,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:12.214331+00:00",
+    "timestamp": "2026-12-17T05:51:54.435655+00:00",
     "symbol": "AARTIIND",
     "ticker": "AARTIIND.NS",
     "scout_stance": "neutral",
@@ -1602,10 +1602,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:13.269148+00:00",
+    "timestamp": "2026-12-17T05:51:55.333933+00:00",
     "symbol": "DEEPAKNTR",
     "ticker": "DEEPAKNTR.NS",
     "scout_stance": "high_conviction",
@@ -1620,7 +1620,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
   },
   {
-    "timestamp": "2026-12-17T05:39:14.691201+00:00",
+    "timestamp": "2026-12-17T05:51:56.226875+00:00",
     "symbol": "TATACHEM",
     "ticker": "TATACHEM.NS",
     "scout_stance": "neutral",
@@ -1635,22 +1635,22 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:39:15.831739+00:00",
+    "timestamp": "2026-12-17T05:51:57.062521+00:00",
     "symbol": "COROMANDEL",
     "ticker": "COROMANDEL.NS",
     "scout_stance": "neutral",
-    "tech_stance": "neutral",
+    "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 6.2,
+    "consensus_score": 7.41,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 6.2/10 below execution threshold 7.0."
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (7.41/10): Bull Conviction 6.8 vs Bear Risk 2.4."
   },
   {
-    "timestamp": "2026-12-17T05:39:17.089913+00:00",
+    "timestamp": "2026-12-17T05:51:58.002482+00:00",
     "symbol": "GNFC",
     "ticker": "GNFC.NS",
     "scout_stance": "neutral",
@@ -1665,22 +1665,22 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:39:18.586106+00:00",
+    "timestamp": "2026-12-17T05:51:59.137110+00:00",
     "symbol": "CHAMBLFERT",
     "ticker": "CHAMBLFERT.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bullish",
+    "tech_stance": "bearish",
     "news_stance": "neutral",
-    "bull_stance": "bullish",
+    "bull_stance": "cautious_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 7.41,
+    "consensus_score": 6.11,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (7.41/10): Bull Conviction 6.8 vs Bear Risk 2.4."
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.11/10)."
   },
   {
-    "timestamp": "2026-12-17T05:39:19.654488+00:00",
+    "timestamp": "2026-12-17T05:51:59.644125+00:00",
     "symbol": "DMART",
     "ticker": "DMART.NS",
     "scout_stance": "neutral",
@@ -1695,10 +1695,40 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:39:20.787872+00:00",
+    "timestamp": "2026-12-17T05:52:00.244272+00:00",
     "symbol": "MUTHOOTFIN",
     "ticker": "MUTHOOTFIN.NS",
     "scout_stance": "neutral",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 6.11,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.11/10)."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:00.846381+00:00",
+    "symbol": "CHOLAFIN",
+    "ticker": "CHOLAFIN.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 6.85,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.85/10)."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:01.444817+00:00",
+    "symbol": "SBILIFE",
+    "ticker": "SBILIFE.NS",
+    "scout_stance": "high_conviction",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
@@ -1707,70 +1737,40 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
   },
   {
-    "timestamp": "2026-12-17T05:39:21.903418+00:00",
-    "symbol": "CHOLAFIN",
-    "ticker": "CHOLAFIN.NS",
+    "timestamp": "2026-12-17T05:52:02.034635+00:00",
+    "symbol": "HDFCLIFE",
+    "ticker": "HDFCLIFE.NS",
     "scout_stance": "high_conviction",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 7.99,
+    "consensus_score": 7.04,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (7.99/10): Bull Conviction 4.0 vs Bear Risk 5.5."
+    "reasoning": "Consensus Approved (7.04/10): Bull Conviction 5.3 vs Bear Risk 4.2."
   },
   {
-    "timestamp": "2026-12-17T05:39:23.088203+00:00",
-    "symbol": "SBILIFE",
-    "ticker": "SBILIFE.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.5 vs Bear Risk 0.9."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:24.294813+00:00",
-    "symbol": "HDFCLIFE",
-    "ticker": "HDFCLIFE.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
-    "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:25.686346+00:00",
+    "timestamp": "2026-12-17T05:52:02.540366+00:00",
     "symbol": "ICICIGI",
     "ticker": "ICICIGI.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.21,
+    "bull_stance": "bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 5.96,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:26.932974+00:00",
+    "timestamp": "2026-12-17T05:52:03.145019+00:00",
     "symbol": "LICI",
     "ticker": "LICI.NS",
     "scout_stance": "neutral",
@@ -1778,44 +1778,44 @@
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 9.1,
+    "consensus_score": 10.0,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:39:27.985179+00:00",
+    "timestamp": "2026-12-17T05:52:03.734461+00:00",
     "symbol": "SHRIRAMFIN",
     "ticker": "SHRIRAMFIN.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
-    "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:29.188421+00:00",
-    "symbol": "M&MFIN",
-    "ticker": "M&MFIN.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.21,
+    "consensus_score": 8.11,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
+    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:39:30.360071+00:00",
+    "timestamp": "2026-12-17T05:52:04.340455+00:00",
+    "symbol": "M&MFIN",
+    "ticker": "M&MFIN.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "neutral",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 4.97,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 4.97/10 below execution threshold 7.0."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:04.858429+00:00",
     "symbol": "MANAPPURAM",
     "ticker": "MANAPPURAM.NS",
     "scout_stance": "neutral",
@@ -1830,7 +1830,7 @@
     "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
   },
   {
-    "timestamp": "2026-12-17T05:39:31.436317+00:00",
+    "timestamp": "2026-12-17T05:52:05.440790+00:00",
     "symbol": "LICHSGFIN",
     "ticker": "LICHSGFIN.NS",
     "scout_stance": "neutral",
@@ -1838,14 +1838,14 @@
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 9.1,
+    "consensus_score": 10.0,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.4 vs Bear Risk 1.5."
   },
   {
-    "timestamp": "2026-12-17T05:39:32.587604+00:00",
+    "timestamp": "2026-12-17T05:52:05.953563+00:00",
     "symbol": "CANFINHOME",
     "ticker": "CANFINHOME.NS",
     "scout_stance": "neutral",
@@ -1860,7 +1860,7 @@
     "reasoning": "Consensus Approved (7.17/10): Bull Conviction 6.7 vs Bear Risk 2.4."
   },
   {
-    "timestamp": "2026-12-17T05:39:33.700913+00:00",
+    "timestamp": "2026-12-17T05:52:06.653464+00:00",
     "symbol": "IDFCFIRSTB",
     "ticker": "IDFCFIRSTB.NS",
     "scout_stance": "neutral",
@@ -1875,7 +1875,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:35.192402+00:00",
+    "timestamp": "2026-12-17T05:52:07.445331+00:00",
     "symbol": "FEDERALBNK",
     "ticker": "FEDERALBNK.NS",
     "scout_stance": "neutral",
@@ -1887,27 +1887,42 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
   },
   {
-    "timestamp": "2026-12-17T05:39:36.388447+00:00",
+    "timestamp": "2026-12-17T05:52:08.142429+00:00",
     "symbol": "AUBANK",
     "ticker": "AUBANK.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 8.11,
+    "bear_stance": "low_risk",
+    "consensus_score": 4.71,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 4.71/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:37.440501+00:00",
+    "timestamp": "2026-12-17T05:52:08.738179+00:00",
     "symbol": "RBLBANK",
     "ticker": "RBLBANK.NS",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:09.240714+00:00",
+    "symbol": "ABFRL",
+    "ticker": "ABFRL.NS",
     "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
@@ -1920,22 +1935,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:38.658866+00:00",
-    "symbol": "ABFRL",
-    "ticker": "ABFRL.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:39.805498+00:00",
+    "timestamp": "2026-12-17T05:52:09.812313+00:00",
     "symbol": "BATAINDIA",
     "ticker": "BATAINDIA.NS",
     "scout_stance": "neutral",
@@ -1950,7 +1950,7 @@
     "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:39:41.036431+00:00",
+    "timestamp": "2026-12-17T05:52:10.344252+00:00",
     "symbol": "PAGEIND",
     "ticker": "PAGEIND.NS",
     "scout_stance": "neutral",
@@ -1962,10 +1962,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:39:42.307669+00:00",
+    "timestamp": "2026-12-17T05:52:10.942629+00:00",
     "symbol": "DABUR",
     "ticker": "DABUR.NS",
     "scout_stance": "neutral",
@@ -1977,12 +1977,27 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:39:43.557414+00:00",
+    "timestamp": "2026-12-17T05:52:11.458397+00:00",
     "symbol": "MARICO",
     "ticker": "MARICO.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 7.41,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (7.41/10): Bull Conviction 6.8 vs Bear Risk 2.4."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:12.040516+00:00",
+    "symbol": "GODREJCP",
+    "ticker": "GODREJCP.NS",
     "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
@@ -1995,22 +2010,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:44.792359+00:00",
-    "symbol": "GODREJCP",
-    "ticker": "GODREJCP.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.7 vs Bear Risk 1.3."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:46.185927+00:00",
+    "timestamp": "2026-12-17T05:52:12.634280+00:00",
     "symbol": "COLPAL",
     "ticker": "COLPAL.NS",
     "scout_stance": "neutral",
@@ -2018,14 +2018,14 @@
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 10.0,
+    "consensus_score": 9.1,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.2 vs Bear Risk 1.1."
+    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
   },
   {
-    "timestamp": "2026-12-17T05:39:47.288332+00:00",
+    "timestamp": "2026-12-17T05:52:13.141664+00:00",
     "symbol": "BRITANNIA",
     "ticker": "BRITANNIA.NS",
     "scout_stance": "high_conviction",
@@ -2040,7 +2040,7 @@
     "reasoning": "Consensus score 6.68/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:48.687585+00:00",
+    "timestamp": "2026-12-17T05:52:13.735568+00:00",
     "symbol": "TATACONSUM",
     "ticker": "TATACONSUM.NS",
     "scout_stance": "neutral",
@@ -2052,57 +2052,12 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:39:49.716630+00:00",
+    "timestamp": "2026-12-17T05:52:14.348714+00:00",
     "symbol": "VBL",
     "ticker": "VBL.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.4 vs Bear Risk 1.5."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:50.956691+00:00",
-    "symbol": "JUBLFOOD",
-    "ticker": "JUBLFOOD.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.4 vs Bear Risk 1.5."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:51.904630+00:00",
-    "symbol": "DEVYANI",
-    "ticker": "DEVYANI.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:52.995688+00:00",
-    "symbol": "DIVISLAB",
-    "ticker": "DIVISLAB.NS",
     "scout_stance": "high_conviction",
     "tech_stance": "bullish",
     "news_stance": "neutral",
@@ -2115,39 +2070,9 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.7."
   },
   {
-    "timestamp": "2026-12-17T05:39:54.090865+00:00",
-    "symbol": "LUPIN",
-    "ticker": "LUPIN.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 8.72,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.72/10): Bull Conviction 2.9 vs Bear Risk 6.6."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:55.390718+00:00",
-    "symbol": "AUROPHARMA",
-    "ticker": "AUROPHARMA.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
-  },
-  {
-    "timestamp": "2026-12-17T05:39:56.854222+00:00",
-    "symbol": "TORNTPHARM",
-    "ticker": "TORNTPHARM.NS",
+    "timestamp": "2026-12-17T05:52:15.341428+00:00",
+    "symbol": "JUBLFOOD",
+    "ticker": "JUBLFOOD.NS",
     "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
@@ -2157,10 +2082,85 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.2 vs Bear Risk 1.1."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:39:57.917506+00:00",
+    "timestamp": "2026-12-17T05:52:16.382563+00:00",
+    "symbol": "DEVYANI",
+    "ticker": "DEVYANI.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:17.514539+00:00",
+    "symbol": "DIVISLAB",
+    "ticker": "DIVISLAB.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:18.361494+00:00",
+    "symbol": "LUPIN",
+    "ticker": "LUPIN.NS",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 9.35,
+    "fact_checker_approved": true,
+    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
+    "judge_verdict": "AVOID",
+    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:19.368427+00:00",
+    "symbol": "AUROPHARMA",
+    "ticker": "AUROPHARMA.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:20.435580+00:00",
+    "symbol": "TORNTPHARM",
+    "ticker": "TORNTPHARM.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 9.34,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (9.34/10): Bull Conviction 8.0 vs Bear Risk 1.7."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:21.374867+00:00",
     "symbol": "ALKEM",
     "ticker": "ALKEM.NS",
     "scout_stance": "neutral",
@@ -2175,7 +2175,7 @@
     "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:39:58.892937+00:00",
+    "timestamp": "2026-12-17T05:52:22.419886+00:00",
     "symbol": "BIOCON",
     "ticker": "BIOCON.NS",
     "scout_stance": "neutral",
@@ -2190,7 +2190,7 @@
     "reasoning": "Bearish Downside Consensus Approved (6.74/10)."
   },
   {
-    "timestamp": "2026-12-17T05:39:59.886490+00:00",
+    "timestamp": "2026-12-17T05:52:23.348615+00:00",
     "symbol": "IPCALAB",
     "ticker": "IPCALAB.NS",
     "scout_stance": "neutral",
@@ -2205,7 +2205,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:40:00.991477+00:00",
+    "timestamp": "2026-12-17T05:52:24.380076+00:00",
     "symbol": "ZYDUSLIFE",
     "ticker": "ZYDUSLIFE.NS",
     "scout_stance": "high_conviction",
@@ -2220,24 +2220,9 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.7 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:40:02.291349+00:00",
+    "timestamp": "2026-12-17T05:52:25.271750+00:00",
     "symbol": "GLENMARK",
     "ticker": "GLENMARK.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 10.0,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.7."
-  },
-  {
-    "timestamp": "2026-12-17T05:40:03.430832+00:00",
-    "symbol": "LAURUSLABS",
-    "ticker": "LAURUSLABS.NS",
     "scout_stance": "high_conviction",
     "tech_stance": "bullish",
     "news_stance": "neutral",
@@ -2250,22 +2235,37 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:04.691141+00:00",
+    "timestamp": "2026-12-17T05:52:26.537433+00:00",
+    "symbol": "LAURUSLABS",
+    "ticker": "LAURUSLABS.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.5 vs Bear Risk 0.9."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:27.624344+00:00",
     "symbol": "SYNGENE",
     "ticker": "SYNGENE.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
+    "bear_stance": "moderate_risk",
+    "consensus_score": 6.74,
     "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Bearish Downside Consensus Approved (6.74/10)."
   },
   {
-    "timestamp": "2026-12-17T05:40:05.888268+00:00",
+    "timestamp": "2026-12-17T05:52:28.441487+00:00",
     "symbol": "APOLLOHOSP",
     "ticker": "APOLLOHOSP.NS",
     "scout_stance": "neutral",
@@ -2280,37 +2280,37 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
   },
   {
-    "timestamp": "2026-12-17T05:40:06.968296+00:00",
+    "timestamp": "2026-12-17T05:52:29.251367+00:00",
     "symbol": "FORTIS",
     "ticker": "FORTIS.NS",
     "scout_stance": "neutral",
-    "tech_stance": "neutral",
+    "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 5.96,
+    "consensus_score": 8.37,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (8.37/10): Bull Conviction 7.4 vs Bear Risk 2.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:08.079711+00:00",
+    "timestamp": "2026-12-17T05:52:30.405474+00:00",
     "symbol": "MAXHEALTH",
     "ticker": "MAXHEALTH.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "neutral",
     "news_stance": "neutral",
-    "bull_stance": "bullish",
+    "bull_stance": "cautious_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 6.68,
+    "consensus_score": 5.22,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 6.68/10 below execution threshold 7.0."
+    "reasoning": "Consensus score 5.22/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:09.288429+00:00",
+    "timestamp": "2026-12-17T05:52:31.386226+00:00",
     "symbol": "COFORGE",
     "ticker": "COFORGE.NS",
     "scout_stance": "neutral",
@@ -2325,7 +2325,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.8 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:40:10.304570+00:00",
+    "timestamp": "2026-12-17T05:52:32.337960+00:00",
     "symbol": "OFSS",
     "ticker": "OFSS.NS",
     "scout_stance": "neutral",
@@ -2340,7 +2340,7 @@
     "reasoning": "Consensus score 4.97/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:11.489082+00:00",
+    "timestamp": "2026-12-17T05:52:33.234592+00:00",
     "symbol": "KPITTECH",
     "ticker": "KPITTECH.NS",
     "scout_stance": "high_conviction",
@@ -2352,10 +2352,10 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.7 vs Bear Risk 1.3."
   },
   {
-    "timestamp": "2026-12-17T05:40:12.790524+00:00",
+    "timestamp": "2026-12-17T05:52:34.156229+00:00",
     "symbol": "LTTS",
     "ticker": "LTTS.NS",
     "scout_stance": "neutral",
@@ -2363,14 +2363,14 @@
     "news_stance": "neutral",
     "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 6.2,
+    "consensus_score": 5.96,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 6.2/10 below execution threshold 7.0."
+    "reasoning": "Consensus score 5.96/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:14.186580+00:00",
+    "timestamp": "2026-12-17T05:52:34.936857+00:00",
     "symbol": "TATAELXSI",
     "ticker": "TATAELXSI.NS",
     "scout_stance": "high_conviction",
@@ -2382,25 +2382,25 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:15.457661+00:00",
+    "timestamp": "2026-12-17T05:52:35.450394+00:00",
     "symbol": "PERSISTENT",
     "ticker": "PERSISTENT.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.53,
+    "bear_stance": "moderate_risk",
+    "consensus_score": 6.21,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
+    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
   },
   {
-    "timestamp": "2026-12-17T05:40:16.535569+00:00",
+    "timestamp": "2026-12-17T05:52:36.249428+00:00",
     "symbol": "TATAPOWER",
     "ticker": "TATAPOWER.NS",
     "scout_stance": "high_conviction",
@@ -2408,44 +2408,44 @@
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 9.81,
+    "consensus_score": 10.0,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (9.81/10): Bull Conviction 8.8 vs Bear Risk 1.8."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.5."
   },
   {
-    "timestamp": "2026-12-17T05:40:17.680490+00:00",
+    "timestamp": "2026-12-17T05:52:36.841892+00:00",
     "symbol": "ADANIGREEN",
     "ticker": "ADANIGREEN.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bearish",
+    "scout_stance": "neutral",
+    "tech_stance": "bullish",
     "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 7.46,
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 9.1,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (7.46/10): Bull Conviction 4.7 vs Bear Risk 4.8."
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
   },
   {
-    "timestamp": "2026-12-17T05:40:18.786196+00:00",
+    "timestamp": "2026-12-17T05:52:37.345558+00:00",
     "symbol": "ADANIPOWER",
     "ticker": "ADANIPOWER.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
+    "bear_stance": "moderate_risk",
+    "consensus_score": 7.58,
     "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (7.58/10): Bull Conviction 2.6 vs Bear Risk 6.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:19.892175+00:00",
+    "timestamp": "2026-12-17T05:52:38.037323+00:00",
     "symbol": "ATGL",
     "ticker": "ATGL.NS",
     "scout_stance": "neutral",
@@ -2460,22 +2460,22 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:40:21.295510+00:00",
+    "timestamp": "2026-12-17T05:52:38.546896+00:00",
     "symbol": "IOC",
     "ticker": "IOC.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 7.26,
+    "bear_stance": "high_bear_risk",
+    "consensus_score": 8.53,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (7.26/10): Bull Conviction 3.0 vs Bear Risk 5.5."
+    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
   },
   {
-    "timestamp": "2026-12-17T05:40:22.826272+00:00",
+    "timestamp": "2026-12-17T05:52:39.055832+00:00",
     "symbol": "BPCL",
     "ticker": "BPCL.NS",
     "scout_stance": "neutral",
@@ -2483,14 +2483,14 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.32,
+    "consensus_score": 6.74,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
+    "reasoning": "Bearish Downside Consensus Approved (6.74/10)."
   },
   {
-    "timestamp": "2026-12-17T05:40:23.962056+00:00",
+    "timestamp": "2026-12-17T05:52:39.649218+00:00",
     "symbol": "GAIL",
     "ticker": "GAIL.NS",
     "scout_stance": "neutral",
@@ -2505,7 +2505,7 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:40:25.140280+00:00",
+    "timestamp": "2026-12-17T05:52:40.240421+00:00",
     "symbol": "PETRONET",
     "ticker": "PETRONET.NS",
     "scout_stance": "neutral",
@@ -2520,7 +2520,7 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
   },
   {
-    "timestamp": "2026-12-17T05:40:26.301459+00:00",
+    "timestamp": "2026-12-17T05:52:40.762503+00:00",
     "symbol": "IGL",
     "ticker": "IGL.NS",
     "scout_stance": "neutral",
@@ -2535,22 +2535,22 @@
     "reasoning": "Consensus Approved (7.17/10): Bull Conviction 6.7 vs Bear Risk 2.4."
   },
   {
-    "timestamp": "2026-12-17T05:40:27.440966+00:00",
+    "timestamp": "2026-12-17T05:52:41.340846+00:00",
     "symbol": "MGL",
     "ticker": "MGL.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.53,
+    "bear_stance": "moderate_risk",
+    "consensus_score": 8.11,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
+    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:40:28.621634+00:00",
+    "timestamp": "2026-12-17T05:52:41.855185+00:00",
     "symbol": "DLF",
     "ticker": "DLF.NS",
     "scout_stance": "neutral",
@@ -2565,22 +2565,22 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:29.888254+00:00",
+    "timestamp": "2026-12-17T05:52:42.439477+00:00",
     "symbol": "GODREJPROP",
     "ticker": "GODREJPROP.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
+    "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 8.61,
+    "consensus_score": 7.89,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (8.61/10): Bull Conviction 8.0 vs Bear Risk 2.2."
+    "reasoning": "Consensus Approved (7.89/10): Bull Conviction 7.1 vs Bear Risk 2.2."
   },
   {
-    "timestamp": "2026-12-17T05:40:31.308904+00:00",
+    "timestamp": "2026-12-17T05:52:43.038585+00:00",
     "symbol": "OBEROIRLTY",
     "ticker": "OBEROIRLTY.NS",
     "scout_stance": "neutral",
@@ -2595,24 +2595,9 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:40:32.497557+00:00",
+    "timestamp": "2026-12-17T05:52:43.636473+00:00",
     "symbol": "PRESTIGE",
     "ticker": "PRESTIGE.NS",
-    "scout_stance": "high_conviction",
-    "tech_stance": "bullish",
-    "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 8.61,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (8.61/10): Bull Conviction 8.0 vs Bear Risk 2.2."
-  },
-  {
-    "timestamp": "2026-12-17T05:40:33.923375+00:00",
-    "symbol": "PHOENIXLTD",
-    "ticker": "PHOENIXLTD.NS",
     "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
@@ -2622,10 +2607,25 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.9 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.4 vs Bear Risk 1.5."
   },
   {
-    "timestamp": "2026-12-17T05:40:35.312775+00:00",
+    "timestamp": "2026-12-17T05:52:44.242694+00:00",
+    "symbol": "PHOENIXLTD",
+    "ticker": "PHOENIXLTD.NS",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bullish",
+    "news_stance": "neutral",
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:44.765689+00:00",
     "symbol": "BRIGADE",
     "ticker": "BRIGADE.NS",
     "scout_stance": "neutral",
@@ -2637,42 +2637,27 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.5 vs Bear Risk 0.9."
   },
   {
-    "timestamp": "2026-12-17T05:40:36.495742+00:00",
+    "timestamp": "2026-12-17T05:52:45.340855+00:00",
     "symbol": "SOBHA",
     "ticker": "SOBHA.NS",
     "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
-    "bull_stance": "strong_bullish",
+    "bull_stance": "bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 9.1,
+    "consensus_score": 8.13,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
+    "reasoning": "Consensus Approved (8.13/10): Bull Conviction 7.2 vs Bear Risk 2.1."
   },
   {
-    "timestamp": "2026-12-17T05:40:37.833962+00:00",
+    "timestamp": "2026-12-17T05:52:45.950505+00:00",
     "symbol": "ACC",
     "ticker": "ACC.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
-    "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.53,
-    "fact_checker_approved": true,
-    "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (8.53/10): Bull Conviction 1.2 vs Bear Risk 7.3."
-  },
-  {
-    "timestamp": "2026-12-17T05:40:39.070712+00:00",
-    "symbol": "AMBUJACEM",
-    "ticker": "AMBUJACEM.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
@@ -2685,7 +2670,22 @@
     "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:40:40.190423+00:00",
+    "timestamp": "2026-12-17T05:52:46.735708+00:00",
+    "symbol": "AMBUJACEM",
+    "ticker": "AMBUJACEM.NS",
+    "scout_stance": "neutral",
+    "tech_stance": "bearish",
+    "news_stance": "neutral",
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 8.0,
+    "fact_checker_approved": true,
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (8.0/10): Bull Conviction 2.0 vs Bear Risk 6.6."
+  },
+  {
+    "timestamp": "2026-12-17T05:52:47.243339+00:00",
     "symbol": "DALBHARAT",
     "ticker": "DALBHARAT.NS",
     "scout_stance": "neutral",
@@ -2700,7 +2700,7 @@
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:40:41.493888+00:00",
+    "timestamp": "2026-12-17T05:52:47.838079+00:00",
     "symbol": "RAMCOCEM",
     "ticker": "RAMCOCEM.NS",
     "scout_stance": "neutral",
@@ -2708,74 +2708,74 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.32,
+    "consensus_score": 7.58,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
+    "reasoning": "Consensus Approved (7.58/10): Bull Conviction 2.6 vs Bear Risk 6.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:42.741007+00:00",
+    "timestamp": "2026-12-17T05:52:48.341657+00:00",
     "symbol": "INDIACEM",
     "ticker": "INDIACEM.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 7.67,
+    "consensus_score": 6.95,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Consensus Approved (7.67/10): Bull Conviction 4.4 vs Bear Risk 5.1."
+    "reasoning": "Bearish Downside Consensus Approved (6.95/10)."
   },
   {
-    "timestamp": "2026-12-17T05:40:43.796860+00:00",
+    "timestamp": "2026-12-17T05:52:48.937193+00:00",
     "symbol": "NBCC",
     "ticker": "NBCC.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "tech_stance": "bullish",
     "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.21,
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 9.1,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
   },
   {
-    "timestamp": "2026-12-17T05:40:44.920119+00:00",
+    "timestamp": "2026-12-17T05:52:49.441999+00:00",
     "symbol": "RVNL",
     "ticker": "RVNL.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bullish",
     "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.21,
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 9.81,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (9.81/10): Bull Conviction 8.8 vs Bear Risk 1.8."
   },
   {
-    "timestamp": "2026-12-17T05:40:46.189017+00:00",
+    "timestamp": "2026-12-17T05:52:49.965509+00:00",
     "symbol": "IRCON",
     "ticker": "IRCON.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bullish",
     "news_stance": "neutral",
-    "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.21,
+    "bull_stance": "strong_bullish",
+    "bear_stance": "low_risk",
+    "consensus_score": 10.0,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.21/10)."
+    "judge_verdict": "BUY_CE",
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:47.393203+00:00",
+    "timestamp": "2026-12-17T05:52:50.539086+00:00",
     "symbol": "PVRINOX",
     "ticker": "PVRINOX.NS",
     "scout_stance": "neutral",
@@ -2790,10 +2790,10 @@
     "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:40:48.590248+00:00",
+    "timestamp": "2026-12-17T05:52:51.055120+00:00",
     "symbol": "SUNTV",
     "ticker": "SUNTV.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
@@ -2802,25 +2802,25 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.5 vs Bear Risk 1.4."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 8.6 vs Bear Risk 1.4."
   },
   {
-    "timestamp": "2026-12-17T05:40:49.895026+00:00",
+    "timestamp": "2026-12-17T05:52:51.640441+00:00",
     "symbol": "ZEEL",
     "ticker": "ZEEL.NS",
     "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
+    "bear_stance": "moderate_risk",
+    "consensus_score": 8.11,
     "fact_checker_approved": true,
-    "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
-    "judge_verdict": "AVOID",
-    "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
+    "risk_override_status": "NO_OVERRIDE",
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (8.11/10): Bull Conviction 1.9 vs Bear Risk 6.8."
   },
   {
-    "timestamp": "2026-12-17T05:40:51.585877+00:00",
+    "timestamp": "2026-12-17T05:52:52.244488+00:00",
     "symbol": "EXIDEIND",
     "ticker": "EXIDEIND.NS",
     "scout_stance": "neutral",
@@ -2828,29 +2828,29 @@
     "news_stance": "neutral",
     "bull_stance": "strong_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 9.34,
+    "consensus_score": 10.0,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (9.34/10): Bull Conviction 8.0 vs Bear Risk 1.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:52.661574+00:00",
+    "timestamp": "2026-12-17T05:52:52.839820+00:00",
     "symbol": "HAVELLS",
     "ticker": "HAVELLS.NS",
-    "scout_stance": "neutral",
+    "scout_stance": "high_conviction",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "high_bear_risk",
-    "consensus_score": 8.63,
+    "consensus_score": 9.35,
     "fact_checker_approved": true,
     "risk_override_status": "RISK_OVERRIDE_TRIGGERED",
     "judge_verdict": "AVOID",
     "reasoning": "Risk Committee Override: Vetoed trade due to Extreme Bear Risk Score (7.50/10)."
   },
   {
-    "timestamp": "2026-12-17T05:40:53.914747+00:00",
+    "timestamp": "2026-12-17T05:52:53.439661+00:00",
     "symbol": "CROMPTON",
     "ticker": "CROMPTON.NS",
     "scout_stance": "high_conviction",
@@ -2862,25 +2862,25 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.6."
   },
   {
-    "timestamp": "2026-12-17T05:40:55.122416+00:00",
+    "timestamp": "2026-12-17T05:52:54.036307+00:00",
     "symbol": "VOLTAS",
     "ticker": "VOLTAS.NS",
-    "scout_stance": "neutral",
-    "tech_stance": "bullish",
+    "scout_stance": "high_conviction",
+    "tech_stance": "bearish",
     "news_stance": "neutral",
-    "bull_stance": "bullish",
-    "bear_stance": "low_risk",
-    "consensus_score": 6.93,
+    "bull_stance": "cautious_bullish",
+    "bear_stance": "moderate_risk",
+    "consensus_score": 7.46,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "AVOID",
-    "reasoning": "Consensus score 6.93/10 below execution threshold 7.0."
+    "judge_verdict": "BUY_PE",
+    "reasoning": "Consensus Approved (7.46/10): Bull Conviction 4.7 vs Bear Risk 4.8."
   },
   {
-    "timestamp": "2026-12-17T05:40:56.288510+00:00",
+    "timestamp": "2026-12-17T05:52:54.546513+00:00",
     "symbol": "BLUESTARCO",
     "ticker": "BLUESTARCO.NS",
     "scout_stance": "high_conviction",
@@ -2892,25 +2892,25 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 0.7."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 10.0 vs Bear Risk 1.0."
   },
   {
-    "timestamp": "2026-12-17T05:40:57.379040+00:00",
+    "timestamp": "2026-12-17T05:52:55.140141+00:00",
     "symbol": "ASTRAL",
     "ticker": "ASTRAL.NS",
     "scout_stance": "neutral",
     "tech_stance": "bullish",
     "news_stance": "neutral",
-    "bull_stance": "bullish",
+    "bull_stance": "strong_bullish",
     "bear_stance": "low_risk",
-    "consensus_score": 8.13,
+    "consensus_score": 9.1,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (8.13/10): Bull Conviction 7.2 vs Bear Risk 2.1."
+    "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
   },
   {
-    "timestamp": "2026-12-17T05:40:58.424551+00:00",
+    "timestamp": "2026-12-17T05:52:55.835815+00:00",
     "symbol": "SUPREMEIND",
     "ticker": "SUPREMEIND.NS",
     "scout_stance": "high_conviction",
@@ -2918,29 +2918,29 @@
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.93,
+    "consensus_score": 7.46,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.93/10)."
+    "reasoning": "Consensus Approved (7.46/10): Bull Conviction 4.7 vs Bear Risk 4.8."
   },
   {
-    "timestamp": "2026-12-17T05:40:59.587870+00:00",
+    "timestamp": "2026-12-17T05:52:56.535152+00:00",
     "symbol": "KEI",
     "ticker": "KEI.NS",
-    "scout_stance": "high_conviction",
+    "scout_stance": "neutral",
     "tech_stance": "bearish",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
     "bear_stance": "moderate_risk",
-    "consensus_score": 6.93,
+    "consensus_score": 6.53,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.93/10)."
+    "reasoning": "Bearish Downside Consensus Approved (6.53/10)."
   },
   {
-    "timestamp": "2026-12-17T05:41:00.892795+00:00",
+    "timestamp": "2026-12-17T05:52:57.041631+00:00",
     "symbol": "SUZLON",
     "ticker": "SUZLON.NS",
     "scout_stance": "neutral",
@@ -2955,22 +2955,22 @@
     "reasoning": "Consensus Approved (9.1/10): Bull Conviction 7.8 vs Bear Risk 1.8."
   },
   {
-    "timestamp": "2026-12-17T05:41:02.097470+00:00",
+    "timestamp": "2026-12-17T05:52:57.635274+00:00",
     "symbol": "CESC",
     "ticker": "CESC.NS",
     "scout_stance": "neutral",
-    "tech_stance": "bearish",
+    "tech_stance": "neutral",
     "news_stance": "neutral",
     "bull_stance": "cautious_bullish",
-    "bear_stance": "moderate_risk",
-    "consensus_score": 6.85,
+    "bear_stance": "low_risk",
+    "consensus_score": 4.71,
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
-    "judge_verdict": "BUY_PE",
-    "reasoning": "Bearish Downside Consensus Approved (6.85/10)."
+    "judge_verdict": "AVOID",
+    "reasoning": "Consensus score 4.71/10 below execution threshold 7.0."
   },
   {
-    "timestamp": "2026-12-17T05:41:03.365883+00:00",
+    "timestamp": "2026-12-17T05:52:58.139604+00:00",
     "symbol": "NHPC",
     "ticker": "NHPC.NS",
     "scout_stance": "neutral",
@@ -2985,7 +2985,7 @@
     "reasoning": "Bearish Downside Consensus Approved (6.32/10)."
   },
   {
-    "timestamp": "2026-12-17T05:41:04.549305+00:00",
+    "timestamp": "2026-12-17T05:52:58.757102+00:00",
     "symbol": "SJVN",
     "ticker": "SJVN.NS",
     "scout_stance": "neutral",
@@ -2997,6 +2997,6 @@
     "fact_checker_approved": true,
     "risk_override_status": "NO_OVERRIDE",
     "judge_verdict": "BUY_CE",
-    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.5 vs Bear Risk 0.9."
+    "reasoning": "Consensus Approved (10.0/10): Bull Conviction 9.3 vs Bear Risk 1.0."
   }
 ]
