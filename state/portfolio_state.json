@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T09:02:21.232776Z",
+  "last_updated": "2026-12-18T09:16:08.609310Z",
   "pool_total": 486629.93000000005,
   "pool_available": 612.9100000000008,
   "pool_deployed": 485932.70000000007,
@@ -86,7 +86,7 @@
       "entry_premium": 20.42,
       "target_premium": 24.1,
       "sl_premium": 17.97,
-      "highest_premium": 22.98,
+      "highest_premium": 23.2,
       "entry_spot": 878.4,
       "sl_spot": 867.86,
       "target_spot": 891.58,
