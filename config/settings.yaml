@@ -20,6 +20,9 @@ capital:
 # F&O UNIVERSE & CONTRACT LOT SIZES
 # ─────────────────────────────────────────────
 fo_universe:
+  # Symbols excluded from F&O scans (Dec 2026: HDFCBANK lost -₹25,885 across 71 trades, 36.6% WR)
+  excluded_symbols:
+    - "HDFCBANK"
   indices:
     - ticker: "^NSEI"
       name: "NIFTY50"
@@ -131,7 +134,7 @@ cas_session:
 # BOT 1: EQUITY INTRADAY CASH STRATEGY CONFIGURATION
 # ─────────────────────────────────────────────
 bot1_equity:
-  enabled: true
+  enabled: false                      # Disabled: Dec 2026 EQUITY_CASH lost -₹13,525.65 vs +₹154.4k options
   cash_margin_multiplier: 1.0         # 1x Cash Margin (No leverage)
   max_allocation_per_trade_pct: 15.0  # Max 15% of total pool per stock cash trade
   max_open_positions: 5               # Max 5 concurrent cash positions

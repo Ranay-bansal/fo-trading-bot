@@ -113,10 +113,22 @@ def run_quant_pipeline() -> None:
         save_fo_state(state)
         return
 
-    # 4. CAS & Intraday Entry Cutoff Check (No new entries after 3:00 PM IST; bypass if force_weekend)
-    if (now_ist.hour > 15 or (now_ist.hour == 15 and now_ist.minute >= 0)) and not args.force_weekend:
-        logger.info(f"Entry Cutoff Reached: Current time is {now_ist.strftime('%H:%M')} IST (cutoff 15:00 IST). Open positions monitored; skipping new entries.")
+    # 4. Entry Cutoff Check parsed from config (scan_end_ist = 13:30 IST avoids afternoon theta bleed)
+    cutoff_str = str(config.get("schedule", {}).get("scan_end_ist", "13:30"))
+    try:
+        cutoff_h, cutoff_m = map(int, cutoff_str.split(":"))
+    except Exception:
+        cutoff_h, cutoff_m = 13, 30
+
+    now_mins = now_ist.hour * 60 + now_ist.minute
+    cutoff_mins = cutoff_h * 60 + cutoff_m
+    if now_mins >= cutoff_mins and not args.force_weekend:
+        logger.info(
+            f"Entry Cutoff Reached: Current time is {now_ist.strftime('%H:%M')} IST "
+            f"(cutoff {cutoff_str} IST). Open positions monitored; skipping new entries."
+        )
         save_fo_state(state)
+        commit_state_to_git("f&o position monitor")
         return
 
     timeframes = ["5m", "15m"]

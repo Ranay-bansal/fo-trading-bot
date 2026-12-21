@@ -1,13 +1,9 @@
 name: F&O High-Frequency Intraday Scan
 
 on:
-  schedule:
-    # 03:48 UTC (09:18 IST) opening scan
-    - cron: '48 3 * * 1-5'
-    # Regular scans every 15 minutes from 09:33 to 14:18 IST (04:03 to 08:48 UTC)
-    - cron: '3,18,33,48 4-8 * * 1-5'
-    # Afternoon session scans at 14:33 and 14:48 IST (09:03 and 09:18 UTC)
-    - cron: '3,18 9 * * 1-5'
+  # Schedule disabled to prevent delayed GitHub queue triggers and duplicate Render runs.
+  # Trigger Render free web service /scan via cron-job.org strictly Mon-Fri 09:18-13:30 IST (03:48-08:00 UTC)
+  # plus position-monitor pings through 15:00 IST (09:30 UTC).
   workflow_dispatch: {}
 
 permissions:

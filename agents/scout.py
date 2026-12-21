@@ -100,8 +100,14 @@ class FOScoutAgent:
             except Exception as e:
                 logger.debug(f"Index screen skip {ticker}: {e}")
 
-        # 2. Screen All NSE F&O Stocks
+        # 2. Screen All NSE F&O Stocks (skipping configured excluded_symbols)
+        excluded_symbols = {
+            str(s).upper().strip()
+            for s in self.config.get("fo_universe", {}).get("excluded_symbols", [])
+        }
         for stk in stocks_list:
+            if str(stk.get("symbol", "")).upper().strip() in excluded_symbols:
+                continue
             ticker = stk["ticker"]
             df = stock_data.get(ticker, pd.DataFrame())
             if df.empty or len(df) < 5:
